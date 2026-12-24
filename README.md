@@ -11,7 +11,7 @@ I'm a **full stack engineer**. For 4 years I've remotely shipped complete produc
 - **Tools:** Git, GitHub, Figma, Vercel, Cloudflare, Claude Code, Cursor, Scrum, Kanban
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,nodejs,express,mongodb,mysql,aws,figma&theme=dark" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mongodb,mysql,aws" alt="Stack" />
 </p>
 
 ---
