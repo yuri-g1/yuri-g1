@@ -5,8 +5,8 @@ I'm a **full stack engineer**. For 4 years I've remotely shipped complete produc
 ---
 
 ### 💻 Tech & Tools
-- **Front-end:** TypeScript, JavaScript, React, Next.js (SSR/SSG), Remix, Vite, Tailwind CSS, Three.js, GSAP, Shopify
-- **Back-end:** Node.js, Express, REST APIs, MongoDB, MySQL, Contentful, Webhooks, AWS (CodeBuild, CloudFront)
+- **Front-end:** HTML, CSS, JavaScript, TypeScript, React, Next.js (SSR/SSG), Remix, Vite, Tailwind CSS, Three.js, GSAP
+- **Back-end:** Node.js, Express, REST APIs, MongoDB, SQL, MySQL, Contentful, Webhooks, AWS (CodeBuild, CloudFront), RPA
 - **Testing & QA:** Playwright, Postman, API testing, Lighthouse, WCAG
 - **Tools:** Git, GitHub, Figma, Vercel, Cloudflare, Claude Code, Cursor, Scrum, Kanban
 
