@@ -29,6 +29,7 @@ I'm a **full stack engineer**. For 4 years I've remotely shipped complete produc
 - **SAP Validator** (freelance) — Node.js + Playwright RPA that checks ~1,000 invoices a day in SAP with OCR (Tesseract.js), turning a full day of manual checking into minutes.
 - **[YourShelf](https://yourshelf-xi.vercel.app/)** — Full stack app where friends recommend movies, games, books and albums. Node.js, Express, MongoDB and Next.js.
 - **[Snoozy](https://snoozy-lp.vercel.app/)** — Chrome extension that tracks time per site and nudges you when a break turns into procrastination.
+- **[Still Live](https://still-live.vercel.app)** — Daily uptime monitor for the sites I ship. A Python script on GitHub Actions checks each one, emails me the result and updates a React dashboard.
 
 ---
 
